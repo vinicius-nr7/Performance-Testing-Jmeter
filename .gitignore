@@ -1,0 +1,24 @@
+# Git ignore padrão
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.tmp
+node_modules/
+.vscode/
+.idea/
+
+# JMeter resultados e arquivos temporários
+results/*.jtl
+results/*.csv
+results/*.log
+results/*.tmp
+results/*.html
+
+# Arquivos do sistema
+*.swp
+*.swo
+
+# Build e cache
+dist/
+build/
